@@ -1,0 +1,27 @@
+{
+  "name": "tjra",
+  "version": "1.0.0",
+  "description": "Website Analytics Events Backend Service",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "processor": "node processor.js",
+    "dev": "nodemon index.js",
+    "dev:processor": "nodemon processor.js",
+    "test:performance": "node test-performance.js"
+  },
+  "keywords": ["analytics", "events", "queue", "api"],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.18.2",
+    "bull": "^4.11.5",
+    "redis": "^4.6.11",
+    "mongoose": "^8.0.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
